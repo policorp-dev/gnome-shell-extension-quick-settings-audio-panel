@@ -1,19 +1,14 @@
 Source: gnome-shell-extension-quick-settings-audio-panel
-Section: unknown
+Section: gnome
 Priority: optional
 Maintainer: OEM Policorp <suporte@policorp.com.br>
 Rules-Requires-Root: no
-Build-Depends:
- debhelper-compat (= 13),
+Build-Depends: debhelper-compat (= 13), libglib2.0-bin
 Standards-Version: 4.7.0
-Homepage: <insert the upstream URL, if relevant>
-#Vcs-Browser: https://salsa.debian.org/debian/gnome-shell-extension-quick-settings-audio-panel
-#Vcs-Git: https://salsa.debian.org/debian/gnome-shell-extension-quick-settings-audio-panel.git
+Homepage: https://github.com/Rayzeq/quick-settings-audio-panel
 
 Package: gnome-shell-extension-quick-settings-audio-panel
-Architecture: any
-Depends:
- ${shlibs:Depends},
- ${misc:Depends},
-Description: <insert up to 60 chars description>
- <Insert long description, indented with spaces.>
+Architecture: all
+Depends: ${misc:Depends}, gnome-shell (>= 51~), gnome-shell (<< 52~), pulseaudio-utils
+Description: Audio controls in GNOME Shell quick settings
+ Adds per-application volume controls and audio device controls.

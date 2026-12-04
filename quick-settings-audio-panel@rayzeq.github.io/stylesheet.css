@@ -1,25 +1,14 @@
-.QSAP-panel-grid {
-	box-shadow: none;
-}
-
-.QSAP-panel-separated {
-	/* Add spacing between panels */
-	margin-bottom: 5px;
-	margin-left: 5px;
-	/* There is too much blank space in the top and bottom of the new panel, we reduce it */
-	padding-top: 10px;
-	padding-bottom: 10px;
-}
-
-.QSAP-panel-merged {
-	/* There is too much blank space in the bottom of the new panel, we remove it.
-	 * Unfortunatly, negative margins are not supported so we can't */
-	/*margin-bottom: -10px;*/
-}
-
 .QSAP-media-section .message {
 	/* Prevent the text from getting too large */
 	width: 100px;
+}
+
+/* SCSS (or gnome-shell's CSS, don't know) is dumb and generates useless rules that messes
+ * with my version of the MPRIS controls, fix that.
+ */
+.quick-settings .QSAP-media-section .message .message-header .message-expand-button {
+	/* This is the value of $base_padding */
+	padding: 6px;
 }
 
 .QSAP-media-section-optional {
